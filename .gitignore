@@ -1,34 +1,153 @@
-# Gradle files
-.gradle/
-build/
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ONQB — Olimpíada Nacional de Química Básica</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f1724}
+    header{background:linear-gradient(90deg,#062f4f 0%,#0b74de 100%); color:white; padding:28px 20px}
+    .container{max-width:980px;margin:0 auto;padding:20px}
+    h1{margin:0;font-size:28px;letter-spacing:-0.5px}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.92)}
+    nav{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+    a.button{background:white;color:var(--accent);padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+    main{padding:28px 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,36,0.06)}
+    h2{margin-top:0}
+    ul{margin:12px 0 0;padding-left:18px}
+    .muted{color:var(--muted)}
+    footer{padding:20px 0;color:var(--muted);text-align:center}
+    .download{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:#eef6ff;color:var(--accent);padding:6px 8px;border-radius:8px;font-weight:600}
+    .small{font-size:13px}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .primary{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    form .row{display:flex;gap:8px;flex-wrap:wrap}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8}
+    textarea{min-height:120px}
+    nav.toplinks{display:flex;gap:12px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr} .container{padding:16px} .card{padding:14px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>ONQB — Olimpíada Nacional de Química Básica</h1>
+      <p class="lead">2ª fase • 1ª Edição — Material institucional e inscrições</p>
+      <nav class="toplinks">
+        <a class="button" href="#regulamento">Regulamento</a>
+        <a class="button" href="#downloads">Downloads</a>
+        <a class="button" href="#resultados">Resultados</a>
+        <a class="button" href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
 
-# Local configuration file (sdk path, etc)
-local.properties
+  <main class="container">
+    <div class="grid">
+      <section>
+        <article class="card">
+          <h2>Bem-vindo</h2>
+          <p class="muted">Aqui você encontra tudo sobre a 2ª fase da ONQB: regulamento, protocolos antifraude, guias para participantes e fiscais, formulário de envio das discursivas e resultados oficiais.</p>
 
-# Log/OS Files
-*.log
+          <div style="margin-top:14px">
+            <span class="tag">Próxima prova</span>
+            <div class="small muted" style="margin-top:8px">Data: <strong>--/--/2025</strong> • Duração: <strong>4 horas</strong></div>
+          </div>
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+          <div class="actions">
+            <a href="#inscricao" class="primary">Inscrição / Link do Meet</a>
+            <a href="#downloads" class="button">Baixar Documentos</a>
+          </div>
+        </article>
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+        <article class="card" id="regulamento" style="margin-top:18px">
+          <h2>Regulamento Oficial</h2>
+          <p class="muted small">Leia o regulamento completo antes de participar. A entrada na prova implica aceitação das regras.</p>
+          <ul>
+            <li>Formato: 10 discursivas (manuscritas) + 10 objetivas (online).</li>
+            <li>Duração: 4 horas. Câmera obrigatória.</li>
+            <li>Proibido: consulta a terceiros, dispositivos, IA e internet.</li>
+            <li>Envio das discursivas: fotos nítidas no formulário oficial.</li>
+          </ul>
+          <div style="margin-top:12px"><a class="button" href="#downloads">Baixar regulamento (.docx/.pdf)</a></div>
+        </article>
 
-# Keystore files
-*.jks
-*.keystore
+        <article class="card" style="margin-top:18px" id="inscricao">
+          <h2>Inscrição & Link da Sala</h2>
+          <p class="muted small">Inscreva-se com os dados oficiais. O link do Google Meet será enviado 24 horas antes por e-mail.</p>
+          <form onsubmit="event.preventDefault(); alert('Inscrição simulada — substitua pelo formulário real.');">
+            <div class="row">
+              <input type="text" placeholder="Nome completo" required />
+              <input type="text" placeholder="Escola" required />
+            </div>
+            <div class="row" style="margin-top:8px">
+              <input type="email" placeholder="E-mail" required />
+              <input type="text" placeholder="Série (8º/9º)" required />
+            </div>
+            <div style="margin-top:10px">
+              <button class="primary">Enviar inscrição</button>
+            </div>
+          </form>
+        </article>
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+      </section>
 
-# Android Profiling
-*.hprof
+      <aside>
+        <div class="card">
+          <h3>Downloads Rápidos</h3>
+          <div class="download" style="margin-top:10px">
+            <a class="button" href="#">Regulamento (PDF)</a>
+            <a class="button" href="#">Formulário de envio (Google Forms)</a>
+            <a class="button" href="#">Modelo de ata</a>
+          </div>
+
+          <h3 style="margin-top:18px">Contato</h3>
+          <p class="small muted">Email: <strong>contato@onqb.org</strong><br/>Organizador: <strong>Nome do Coordenador</strong></p>
+
+          <h3 style="margin-top:18px">Status</h3>
+          <p class="small">1ª fase: concluída<br/>Convocados: <strong>___</strong></p>
+        </div>
+
+        <div class="card" style="margin-top:16px" id="resultados">
+          <h3>Resultados & Ranking</h3>
+          <p class="muted small">Os resultados oficiais serão publicados nesta seção após a correção.</p>
+          <div style="margin-top:10px"><a class="button" href="#">Ver ranking (em breve)</a></div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Fiscais & Protocolo</h3>
+          <p class="small muted">Manual do fiscal, protocolo antifraude e checklist de aplicação.</p>
+          <div style="margin-top:8px"><a class="button" href="#downloads">Baixar manual</a></div>
+        </div>
+      </aside>
+
+    </div>
+
+    <section style="margin-top:22px">
+      <div class="card">
+        <h2 id="contato">Fale Conosco</h2>
+        <p class="muted small">Dúvidas, recursos e solicitações técnicas — envie sua mensagem.</p>
+        <form onsubmit="event.preventDefault(); alert('Mensagem enviada (simulação).');">
+          <input placeholder="Seu nome" required />
+          <input placeholder="Seu e-mail" type="email" required />
+          <textarea placeholder="Mensagem" required></textarea>
+          <div style="margin-top:8px"><button class="primary">Enviar mensagem</button></div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="small muted">© ONQB • Projeto estudantil • Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+</body>
+</html>
